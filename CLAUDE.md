@@ -61,6 +61,7 @@ quietly wrong. Check this list before assuming the site is current.
 | Sargassum conditions banner | `guides/cancun-sargassum-season.html`, the `.alert` at the top | **Monthly in season.** It is labelled with the month, so a stale one is obvious and embarrassing |
 | `(2026 Guide)` in titles | 5 guide `<title>` tags | **January 2027** |
 | "Freshly renovated in 2026" | `resorts/hyatt-zilara.html`, `resorts/index.html`, honeymoon guide | Through 2027; "freshly" ages faster than the year does |
+| Japan sargassum pledge | `guides/cancun-sargassum-season.html`, `#effort` section + the "How do resorts deal with sargassum?" FAQ (visible **and** JSON-LD) | **February 2027**, after JICA's Cancún/Playa del Carmen seminars, and again when the ships arrive. Copy says no delivery date has been announced; update the tense once one has. Source: Riviera Maya News, 2026-11-10 |
 
 Two lessons from that sweep worth keeping:
 
